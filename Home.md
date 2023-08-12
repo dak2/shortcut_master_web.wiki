@@ -25,3 +25,8 @@ login_button
 loginButton
 ```
 
+### ref
+https://zenn.dev/sakito/articles/af87061a5016e6
+https://github.com/alan2207/bulletproof-react/tree/master
+https://nextjs.org/docs/app/building-your-application/routing/colocation
+https://stackoverflow.com/questions/71901961/nextjs-nested-routing-subpages-with-context-and-layout
