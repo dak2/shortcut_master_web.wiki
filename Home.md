@@ -1,5 +1,8 @@
 # folder structure
-## folder name is lower camel case
+## structure
+
+## naming
+### folder name is lower camel case
 
 ```plaintext
 // ok
@@ -11,8 +14,8 @@ user_login
 UserLogin
 ```
 
-## file name
-### (jsx|tsx) file name is upper camel case
+### file name
+#### (jsx|tsx) file name is upper camel case
 
 ```plaintext
 // ok
@@ -24,7 +27,7 @@ login_button
 loginButton
 ```
 
-### entity(model) file name is upper camel case
+#### entity(model) file name is upper camel case
 
 ```plaintext
 // ok
