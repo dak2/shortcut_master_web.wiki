@@ -1,8 +1,40 @@
-# folder structure
+# directory structure
 ## structure
+- (features)
+  - Directory of each feature is in `(features)` direcotory
+  - It has components to be rendered after login
+- providers
+  - Directory containing files related to authentication
+
+```
+├── src
+│   ├── app
+│   │   ├── (features)
+│   │   │   ├── (quiz)
+│   │   │   │   ├── Quiz.ts
+│   │   │   │   └── quizzes
+│   │   │   │       ├── page.tsx
+│   │   │   │       └── quizzes.tsx
+│   │   │   └── dashboard
+│   │   │       └── page.tsx
+│   │   ├── components
+│   │   │   └── button
+│   │   │       ├── LoginButton.tsx
+│   │   │       └── LogoutButton.tsx
+│   │   ├── layout.tsx
+│   │   ├── page.tsx
+│   │   ├── providers
+│   │   │   ├── GoogleLoginProvider.tsx
+│   │   │   └── UserProvider.tsx
+│   │   └── utils
+│   │       └── auth.ts
+│   └── styles
+│       ├── Home.module.css
+│       └── globals.css
+```
 
 ## naming
-### folder name is lower camel case
+### directory name is lower camel case
 
 ```plaintext
 // ok
